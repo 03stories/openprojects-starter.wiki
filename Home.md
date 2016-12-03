@@ -1,1 +1,2 @@
-#Welcome to the openprojects-starter wiki!
+# Open Projects Template
+Just testing to see how the GitHub wiki works.
